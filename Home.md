@@ -1,4 +1,4 @@
-Welcome to the ForgottenVillage wiki!
+Project Details
 
 # Design
 It is an imaginary village suddenly every one became zombie and started moving towards to your place since they smell human flesh from you so You have survive from them.
